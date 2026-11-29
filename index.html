@@ -4,7 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Portfolio of Fayemi Oluwanifemi David — AI Automation Specialist and AI Agent Developer building practical AI-powered workflows.">
-  <meta name="theme-color" content="#09090d">
+  <meta name="theme-color" content="#080910">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fayemi Oluwanifemi David — AI Automation Specialist">
+  <meta property="og:description" content="I build intelligent workflows, useful AI agents and connected systems that reduce repetitive work.">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <title>Fayemi Oluwanifemi David — AI Automation Specialist</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,16 +17,17 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <div class="noise"></div>
   <header class="site-header">
     <a class="wordmark" href="#home" aria-label="Fayemi home"><span class="mark">F</span><span>FAYEMI<span class="muted">.DEV</span></span></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav">
+    <button class="menu-toggle" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="primary-navigation" aria-label="Main navigation">
       <a href="#work">Work</a><a href="#about">About</a><a href="#stack">Toolkit</a><a href="#contact" class="nav-cta">Let's connect <span>↗</span></a>
     </nav>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero section-wrap" id="home">
       <div class="hero-copy">
         <div class="eyebrow"><span class="pulse"></span> AVAILABLE FOR REMOTE OPPORTUNITIES</div>
@@ -33,7 +39,7 @@
         </div>
         <div class="hero-meta"><span>LAGOS, NIGERIA</span><i></i><span>AI AUTOMATION · AI AGENTS · INTEGRATIONS</span></div>
       </div>
-      <div class="hero-visual" aria-label="Abstract workflow illustration">
+      <div class="hero-visual" role="img" aria-label="Abstract illustration showing AI agents, workflows and integrations connected around an intelligent core">
         <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
         <div class="visual-core"><div class="core-symbol">✳</div><span>INTELLIGENCE<br>IN MOTION</span></div>
         <div class="node node-a"><span class="node-icon">✦</span><span>AI AGENT</span><b class="node-dot"></b></div>
@@ -44,7 +50,7 @@
       <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>BUILDING PRACTICAL AI AUTOMATION</span></div>
     </section>
 
-    <section class="intro-strip">
+    <section class="intro-strip" aria-label="Professional focus">
       <div class="section-wrap strip-inner"><span class="strip-label">MY FOCUS</span><p>Connecting AI to real-world tools and workflows — turning repetitive processes into <em>reliable systems.</em></p></div>
     </section>
 

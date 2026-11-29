@@ -3,20 +3,21 @@
 A responsive, static portfolio website for Fayemi Oluwanifemi David.
 
 ## Files
-- `index.html` — page content and structure
-- `styles.css` — responsive visual design
-- `script.js` — mobile navigation and current year
+- `index.html` — page content, structure and social metadata
+- `styles.css` — responsive visual design, motion and reduced-motion support
+- `script.js` — accessible mobile navigation, scroll reveals and hero pointer lighting
+- `favicon.svg` — lightweight site icon
 
 ## Preview locally
-Open `index.html` in a browser.
+Open `index.html` in a browser. An internet connection is used for Google Fonts; the rest of the site is static.
 
 ## Free deployment
-This site can be published using GitHub Pages or Cloudflare Pages. No build command is required; the publish directory is the repository root.
+Publish the repository root using GitHub Pages. No build command is required. Keep the repository name unchanged to preserve the existing GitHub Pages URL.
 
 ## Before publishing
-1. Verify the LinkedIn URL and GitHub profile URL.
-2. Add approved project demo video and screenshot links.
-3. Review every project description against its final workflow and README.
+1. Confirm the LinkedIn and GitHub profile links.
+2. Add approved project demo video and screenshot links when ready.
+3. Review each project description against its final workflow and README.
 4. Add individual project detail pages when the case studies are ready.
 
-All project cards currently describe independent demonstrations, not paid client deployments. The visual mockups are CSS illustrations, not screenshots of real software.
+All project cards describe independently built demonstrations, not paid client deployments. The project visuals are CSS illustrations, not screenshots of live software.
