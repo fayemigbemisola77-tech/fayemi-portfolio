@@ -21,3 +21,14 @@ Publish the repository root using GitHub Pages. No build command is required. Ke
 4. Add individual project detail pages when the case studies are ready.
 
 All project cards describe independently built demonstrations, not paid client deployments. The project visuals are CSS illustrations, not screenshots of live software.
+
+
+## Project screenshots
+
+The three featured project cards load screenshots from these repository paths:
+
+- `assets/projects/executive-assistant/workflow.png`
+- `assets/projects/lead-qualification/workflow.png`
+- `assets/projects/marketing-automation/workflow.png`
+
+Keep these paths and filenames unchanged unless you also update the image references in `index.html`.
