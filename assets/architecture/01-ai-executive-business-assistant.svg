@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#a78bfa"/></marker>
+ <marker id="arrow-muted" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#756b8b"/></marker>
+ <filter id="shadow"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="1600" height="900" fill="#0b0b12"/>
+<text x="70" y="78" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700">AI Executive Business Assistant</text>
+<text x="70" y="119" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="18">n8n architecture • based on the latest supplied workflow export • inactive in export</text>
+
+<rect x="70" y="220" width="260" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="70" y="220" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="94" y="258" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Chat message received</text>
+<text x="94" y="288" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Incoming user request</text>
+<text x="314" y="314" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">TRIGGER</text>
+<rect x="430" y="220" width="300" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="430" y="220" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="454" y="258" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">AI Agent</text>
+<text x="454" y="288" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Interprets request and selects</text>
+<text x="454" y="311" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">tools</text>
+<text x="714" y="314" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">ORCHESTRATOR</text>
+<rect x="850" y="150" width="280" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="850" y="150" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="874" y="188" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">OpenAI Chat Model</text>
+<text x="874" y="218" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Language model for the agent</text>
+<text x="1114" y="244" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">CONNECTED</text>
+<rect x="850" y="300" width="280" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="850" y="300" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="874" y="338" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Simple Memory</text>
+<text x="874" y="368" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Conversation context</text>
+<text x="1114" y="394" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">CONNECTED</text>
+<rect x="1250" y="120" width="280" height="105" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="1250" y="120" width="7" height="105" rx="3" fill="#a78bfa"/>
+<text x="1274" y="158" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Google Calendar</text>
+<text x="1274" y="188" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Check availability</text>
+<text x="1514" y="209" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">TOOL</text>
+<rect x="1250" y="255" width="280" height="105" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="1250" y="255" width="7" height="105" rx="3" fill="#a78bfa"/>
+<text x="1274" y="293" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Google Calendar</text>
+<text x="1274" y="323" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Create event</text>
+<text x="1514" y="344" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">TOOL</text>
+<rect x="1250" y="390" width="280" height="105" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="1250" y="390" width="7" height="105" rx="3" fill="#a78bfa"/>
+<text x="1274" y="428" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Gmail send tool</text>
+<text x="1274" y="458" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Email tool attached to agent</text>
+<text x="1514" y="479" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">TOOL</text>
+<rect x="430" y="510" width="300" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="430" y="510" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="454" y="548" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Simple Vector Store</text>
+<text x="454" y="578" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Knowledge retrieval tool</text>
+<text x="454" y="601" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">attached to agent</text>
+<text x="714" y="604" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">CONNECTED</text>
+<rect x="850" y="510" width="280" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="850" y="510" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="874" y="548" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Embeddings OpenAI</text>
+<text x="874" y="578" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Embeddings for retrieval</text>
+<text x="874" y="601" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">store</text>
+<text x="1114" y="604" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">CONNECTED</text>
+<rect x="70" y="510" width="260" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="70" y="510" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="94" y="548" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Google Docs</text>
+<text x="94" y="578" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Get a document</text>
+<text x="314" y="604" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">INGESTION</text>
+<rect x="70" y="680" width="260" height="100" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="70" y="680" width="7" height="100" rx="3" fill="#a78bfa"/>
+<text x="94" y="718" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Default Data Loader</text>
+<text x="94" y="748" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Document loader</text>
+<text x="314" y="764" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">INGESTION</text>
+<rect x="430" y="680" width="300" height="100" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="430" y="680" width="7" height="100" rx="3" fill="#a78bfa"/>
+<text x="454" y="718" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Simple Vector Store 1</text>
+<text x="454" y="748" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Insert-mode store •</text>
+<text x="454" y="771" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">company_knowledge</text>
+<text x="714" y="764" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">INGESTION</text>
+<rect x="850" y="690" width="280" height="100" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="850" y="690" width="7" height="100" rx="3" fill="#a78bfa"/>
+<text x="874" y="728" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Vector Store 2 + Embeddings</text>
+<text x="874" y="758" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Separate retrieval branch</text>
+<text x="1114" y="774" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">UNATTACHED</text>
+<rect x="1250" y="690" width="280" height="100" rx="18" fill="#171522" stroke="#fbbf24" stroke-width="2"/>
+<rect x="1250" y="690" width="7" height="100" rx="3" fill="#fbbf24"/>
+<text x="1274" y="728" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Answer questions with a vector store</text>
+<text x="1274" y="758" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Tool node exists but is not</text>
+<text x="1274" y="781" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">connected to AI Agent</text>
+<text x="1514" y="774" text-anchor="end" fill="#fbbf24" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">UNATTACHED</text>
+<path d="M330,275 L430,275" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M730,245 L850,205" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M730,275 L850,355" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M730,245 L1250,170" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M730,275 L1250,305" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M730,305 L1250,440" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M580,330 L580,510" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M1130,205 L1250,170" fill="none" stroke="#756b8b" stroke-width="3" marker-end="url(#arrow-muted)"/>
+<path d="M330,565 L430,730" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M200,620 L200,680" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M730,735 L850,740" fill="none" stroke="#756b8b" stroke-width="3" marker-end="url(#arrow-muted)"/>
+<path d="M1130,740 L1250,740" fill="none" stroke="#756b8b" stroke-width="3" marker-end="url(#arrow-muted)"/>
+<path d="M330,730 L430,730" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="380" y="712" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="13">loader → insert store</text>
+<rect x="70" y="815" width="1460" height="72" rx="12" fill="#211d18" stroke="#fbbf24"/>
+<text x="88" y="844" fill="#fbbf24" font-family="Inter,Arial,sans-serif" font-size="15">Export caveat: the document-ingestion chain and the separate “Answer questions with a vector store” node are not connected to the agent’s retrieval tool in the</text>
+<text x="88" y="866" fill="#fbbf24" font-family="Inter,Arial,sans-serif" font-size="15">exported graph. The plain Gmail node is also unconnected; the Gmail_send_tool is attached.</text>
+</svg>
