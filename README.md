@@ -1,24 +1,21 @@
-# Fayemi — AI Automation Portfolio
+# FAYEMI.DEV — Multi-page AI Automation Portfolio
 
-Personal portfolio website for Fayemi Oluwanifemi David, AI Automation Specialist.
+## Deployment
+Upload the contents of this folder to the root of the existing `fayemi-portfolio` GitHub repository (the `main` branch). Keep the existing `assets/` folder and its project screenshots. Do not create a nested folder around these files.
 
-## Files
-- `index.html` — portfolio structure and project content
-- `styles.css` — responsive styling and interactions presentation
-- `script.js` — mobile navigation, scroll reveal, project filters and screenshot lightbox
-- `favicon.svg` — site icon
-- `project-docs/README-AI-Career-Discovery-Application-Assistant.md` — documentation for the newly featured additional project
+## Pages
+- `index.html` — Home
+- `about.html` — About, toolkit, education and CV
+- `projects.html` — All project case studies
+- `projects/*.html` — Individual project detail pages
+- `journal.html` — Build Journal landing page (planned articles are clearly labelled)
+- `contact.html` — Contact details
 
-## Project gallery
-The portfolio separates three Featured Projects from seven More Automations. The new **AI Career Discovery & Application Assistant** replaces the former AI Sales Assistant card.
+## Assets to preserve
+The pages reference existing screenshots under `assets/projects/`. Keep the repository's existing `assets/` directory intact, including `assets/projects/ai-career-discovery/workflow.png`.
 
-Its screenshot is expected at:
-`assets/projects/ai-career-discovery/workflow.png`
+## Transparency
+All listed projects are independent builds/demonstrations. No paid client deployments, client names, measured business outcomes or testimonials are claimed. The project pages describe intended use cases and workflow designs, with limitations noted where relevant.
 
-Keep the existing `assets` folder and all other workflow image paths unchanged when updating the website.
-
-## Deploying with GitHub Pages
-Upload the updated root files (`index.html`, `styles.css`, `script.js`, `README.md`, and `favicon.svg`) to the repository root and commit to the configured Pages branch. Upload the project documentation separately if desired. Do not delete the existing `assets` folder.
-
-## Accuracy note
-The new project description is based on the supplied n8n JSON export. The export contains configured job-source request nodes and candidate/job assessment logic, but several endpoint configurations and connections require validation. The portfolio therefore describes it as a job-discovery and fit-assessment workflow and does not claim automatic application submission.
+## Technical notes
+Static HTML/CSS/JS; suitable for GitHub Pages. No build step or framework required. The existing `styles.css`, `script.js` and `favicon.svg` are retained.
