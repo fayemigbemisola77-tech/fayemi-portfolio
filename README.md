@@ -38,3 +38,7 @@ The site is designed for GitHub Pages from the repository root on the `main` bra
 ## Accuracy note
 
 Projects are independent builds and demonstrations, not paid client deployments. Additional case-study descriptions and technical details should be added only after reviewing the relevant project documentation and current workflow.
+
+
+## Project gallery update
+The portfolio now separates three featured projects from seven additional automation demonstrations. The additional gallery includes project names, concise descriptions, conservative technology labels, category filters, and a click-to-enlarge workflow screenshot viewer. All projects are independent demonstrations, not client deployments.

@@ -40,3 +40,34 @@
 @media(max-width:1000px){.featured-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.featured-project-grid .project-featured{grid-column:span 2}.automation-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:700px){.featured-project-grid{grid-template-columns:1fr}.featured-project-grid .project-featured{grid-column:auto}.featured-project-grid .project-art{height:220px}.more-automations{margin-top:58px;padding-top:38px}.more-automations-heading{display:block}.more-automations-heading>p{margin-top:13px}.automation-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.automation-shot-frame{height:125px}}
 @media(max-width:430px){.automation-shot-frame{height:105px}.featured-project-grid .project-card{padding:16px}}
+
+
+/* Phase 3: named automation cards, filters and image viewer */
+.automation-tools{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 20px}
+.automation-filter{border:1px solid #e2deeb;background:#fff;color:#666172;border-radius:999px;padding:9px 14px;font:600 10px var(--body);cursor:pointer;transition:all .22s ease}
+.automation-filter:hover,.automation-filter:focus-visible{border-color:#a88aff;color:#5f43a6;outline:none}
+.automation-filter.is-active{background:#171321;color:#f4efff;border-color:#171321;box-shadow:0 5px 16px #17132118}
+.automation-filter span{margin-left:5px;color:#c2adff;font-size:9px}
+.automation-gallery{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:17px}
+.automation-card{min-width:0;overflow:hidden;border:1px solid #e8e5ef;border-radius:10px;background:#fff;box-shadow:0 4px 18px #20133b08;transition:transform .3s var(--ease),box-shadow .3s,border-color .3s}
+.automation-card:hover{transform:translateY(-5px);border-color:#d2c4f0;box-shadow:0 18px 38px #24134c12}
+.automation-card[hidden]{display:none}
+.automation-image-button{display:block;width:100%;padding:0;border:0;background:transparent;text-align:left;cursor:zoom-in}
+.automation-card .automation-shot-frame{height:175px;border:0;border-radius:0;border-bottom:1px solid #e8e5ef}
+.automation-shot-frame img{padding:9px}
+.image-zoom{position:absolute;z-index:4;right:12px;bottom:11px;width:28px;height:28px;display:grid;place-items:center;border:1px solid #ffffff38;border-radius:50%;background:#11101bd9;color:#e8ddff;font-size:14px;opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s}
+.automation-image-button:hover .image-zoom,.automation-image-button:focus-visible .image-zoom{opacity:1;transform:translateY(0)}
+.automation-card-copy{padding:17px 17px 18px}
+.automation-card-kicker{color:#9277c7;font:700 8px var(--display);letter-spacing:1.35px}
+.automation-card-copy h4{margin:8px 0 8px;color:#171521;font:800 17px/1.3 var(--display);letter-spacing:-.45px}
+.automation-card-copy p{min-height:67px;margin:0;color:#777583;font-size:11px;line-height:1.75}
+.automation-card-copy .tag-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.automation-card-copy .tag-row span{padding:5px 7px;border-radius:4px;background:#f2eff8;color:#75658f;font-size:8px;font-weight:600}
+.image-lightbox{width:min(1000px,calc(100% - 32px));max-width:none;max-height:90vh;padding:18px;border:1px solid #ffffff25;border-radius:12px;background:#111019;color:#fff;box-shadow:0 25px 90px #0009}
+.image-lightbox::backdrop{background:#07060dcc;backdrop-filter:blur(5px)}
+.lightbox-close{position:absolute;top:10px;right:12px;width:34px;height:34px;border:1px solid #ffffff30;border-radius:50%;background:#ffffff12;color:#fff;font-size:23px;cursor:pointer}
+.lightbox-title{margin:2px 44px 14px 2px;color:#d9cff0;font:700 12px var(--display);letter-spacing:.4px}
+.lightbox-image{display:block;width:100%;max-height:calc(90vh - 90px);object-fit:contain;border-radius:5px;background:#090910}
+@media(max-width:1000px){.automation-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.automation-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.automation-card-copy{padding:13px}.automation-card-copy h4{font-size:14px}.automation-card-copy p{font-size:10px;min-height:90px}.automation-card .automation-shot-frame{height:135px}.automation-tools{gap:7px}.automation-filter{padding:8px 11px;font-size:9px}}
+@media(max-width:430px){.automation-gallery{grid-template-columns:1fr}.automation-card .automation-shot-frame{height:180px}.automation-card-copy p{min-height:0}.image-zoom{opacity:1;transform:none}}

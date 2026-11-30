@@ -64,4 +64,40 @@
       hero.style.setProperty('--pointer-y', `${event.clientY - bounds.top}px`);
     });
   }
+
+  // Filter the additional project gallery without reloading the page.
+  const filters = document.querySelectorAll('.automation-filter');
+  const automationCards = document.querySelectorAll('.automation-card');
+  filters.forEach(button => {
+    button.addEventListener('click', () => {
+      const selected = button.dataset.filter;
+      filters.forEach(item => {
+        const active = item === button;
+        item.classList.toggle('is-active', active);
+        item.setAttribute('aria-pressed', String(active));
+      });
+      automationCards.forEach(card => {
+        card.hidden = selected !== 'all' && card.dataset.category !== selected;
+      });
+    });
+  });
+
+  // Open workflow screenshots in an accessible native dialog.
+  const lightbox = document.querySelector('.image-lightbox');
+  const lightboxImage = lightbox?.querySelector('.lightbox-image');
+  const lightboxTitle = lightbox?.querySelector('.lightbox-title');
+  document.querySelectorAll('[data-lightbox]').forEach(button => {
+    button.addEventListener('click', () => {
+      if (!lightbox || !lightboxImage) return;
+      lightboxImage.src = button.dataset.lightbox;
+      lightboxImage.alt = `${button.dataset.title || 'Workflow'} screenshot enlarged`;
+      if (lightboxTitle) lightboxTitle.textContent = button.dataset.title || 'Workflow screenshot';
+      lightbox.showModal();
+    });
+  });
+  lightbox?.querySelector('.lightbox-close')?.addEventListener('click', () => lightbox.close());
+  lightbox?.addEventListener('click', event => {
+    if (event.target === lightbox) lightbox.close();
+  });
+
 })();
