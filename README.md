@@ -14,8 +14,5 @@ Upload the contents of this folder to the root of the existing `fayemi-portfolio
 ## Assets to preserve
 The pages reference existing screenshots under `assets/projects/`. Keep the repository's existing `assets/` directory intact, including `assets/projects/ai-career-discovery/workflow.png`.
 
-## Transparency
-All listed projects are independent builds/demonstrations. No paid client deployments, client names, measured business outcomes or testimonials are claimed. The project pages describe intended use cases and workflow designs, with limitations noted where relevant.
-
 ## Technical notes
 Static HTML/CSS/JS; suitable for GitHub Pages. No build step or framework required. The existing `styles.css`, `script.js` and `favicon.svg` are retained.
