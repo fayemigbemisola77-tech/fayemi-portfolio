@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#a78bfa"/></marker>
+ <marker id="arrow-muted" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#756b8b"/></marker>
+ <filter id="shadow"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="1600" height="900" fill="#0b0b12"/>
+<text x="70" y="78" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700">AI Marketing Automation</text>
+<text x="70" y="119" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="18">n8n architecture • one brief → three campaign drafts → image/PDF and delivery branches • inactive in export</text>
+
+<rect x="70" y="230" width="240" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="70" y="230" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="94" y="268" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">On form submission</text>
+<text x="94" y="298" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Business brief +</text>
+<text x="94" y="321" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">audience + tone + CTA +</text>
+<text x="94" y="344" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">email</text>
+<text x="294" y="324" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">TRIGGER</text>
+<rect x="370" y="230" width="250" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="370" y="230" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="394" y="268" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Prepare Variables</text>
+<text x="394" y="298" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Prepares form values</text>
+<text x="604" y="324" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">PREP</text>
+<rect x="680" y="230" width="270" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="680" y="230" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="704" y="268" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Message a model</text>
+<text x="704" y="298" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">GPT-4o-mini creates 3</text>
+<text x="704" y="321" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">campaign variations</text>
+<text x="934" y="324" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">AI</text>
+<rect x="1010" y="230" width="270" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="1010" y="230" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="1034" y="268" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Code in JavaScript1</text>
+<text x="1034" y="298" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Parses JSON into campaigns</text>
+<text x="1034" y="321" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">array</text>
+<text x="1264" y="324" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">PARSE</text>
+<rect x="1330" y="230" width="220" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="1330" y="230" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="1354" y="268" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Split Out</text>
+<text x="1354" y="298" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">One item per campaign</text>
+<text x="1534" y="324" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">SPLIT</text>
+<rect x="1330" y="470" width="220" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="1330" y="470" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="1354" y="508" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Generate an image</text>
+<text x="1354" y="538" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">GPT Image 1 uses</text>
+<text x="1354" y="561" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">image_prompt</text>
+<text x="1534" y="564" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">IMAGE</text>
+<rect x="1010" y="470" width="270" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="1010" y="470" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="1034" y="508" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Build HTML report</text>
+<text x="1034" y="538" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Creates campaign HTML +</text>
+<text x="1034" y="561" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">filename</text>
+<text x="1264" y="564" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">REPORT</text>
+<rect x="680" y="470" width="270" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="680" y="470" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="704" y="508" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Convert HTML to PDF</text>
+<text x="704" y="538" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Renders report to PDF file</text>
+<text x="934" y="564" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">PDF</text>
+<rect x="370" y="470" width="250" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="370" y="470" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="394" y="508" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Merge</text>
+<text x="394" y="538" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Combine by position</text>
+<text x="604" y="564" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">MERGE</text>
+<rect x="70" y="470" width="240" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="70" y="470" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="94" y="508" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Google Drive</text>
+<text x="94" y="538" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Upload PDF to Drive root</text>
+<text x="294" y="564" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">DELIVERY</text>
+<rect x="370" y="690" width="250" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="370" y="690" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="394" y="728" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Merge1</text>
+<text x="394" y="758" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Combine by position</text>
+<text x="604" y="784" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">MERGE</text>
+<rect x="70" y="690" width="240" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
+<rect x="70" y="690" width="7" height="110" rx="3" fill="#a78bfa"/>
+<text x="94" y="728" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Gmail</text>
+<text x="94" y="758" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Sends delivery email</text>
+<text x="294" y="784" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">DELIVERY</text>
+<path d="M310,285 L370,285" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M620,285 L680,285" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M950,285 L1010,285" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M1280,285 L1330,285" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M1440,340 L1440,470" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M1330,525 L1280,525" fill="none" stroke="#756b8b" stroke-width="3" marker-end="url(#arrow-muted)"/>
+<path d="M1010,525 L950,525" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M680,525 L620,525" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M370,525 L310,525" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M680,580 L495,690" fill="none" stroke="#756b8b" stroke-width="3" marker-end="url(#arrow-muted)"/>
+<text x="587.5" y="625.0" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="13" text-anchor="middle">PDF → Merge1</text>
+<path d="M190,580 L370,745" fill="none" stroke="#756b8b" stroke-width="3" marker-end="url(#arrow-muted)"/>
+<text x="280.0" y="652.5" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="13" text-anchor="middle">Drive → Merge1</text>
+<path d="M370,745 L310,745" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="70" y="815" width="1460" height="72" rx="12" fill="#211d18" stroke="#fbbf24"/>
+<text x="88" y="844" fill="#fbbf24" font-family="Inter,Arial,sans-serif" font-size="15">Export caveat: the PDF node has two connections into Merge and one into Merge1; Drive also feeds Merge1. The diagram simplifies the duplicate PDF-to-Merge input</text>
+<text x="88" y="866" fill="#fbbf24" font-family="Inter,Arial,sans-serif" font-size="15">for readability. The HTML template does not embed the generated image. Verify merge inputs, PDF binary handling and Gmail attachment/link mapping. No direct</text>
+</svg>
