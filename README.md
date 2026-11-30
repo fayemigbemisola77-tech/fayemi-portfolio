@@ -1,34 +1,40 @@
 # Fayemi — AI Automation Portfolio
 
-A responsive, static portfolio website for Fayemi Oluwanifemi David.
+A responsive personal portfolio for AI automation and agent workflow demonstrations. Hosted with GitHub Pages.
+
+## Featured projects
+
+The first three projects are presented as featured case-study cards:
+- AI Executive Business Assistant
+- AI Lead Qualification & CRM
+- AI Marketing Automation
+
+## More Automations
+
+A separate screenshot gallery is prepared for seven additional independent builds. Add each screenshot using the exact path below; the gallery will display it automatically after GitHub Pages deploys. Until a screenshot is uploaded, a styled placeholder remains visible.
+
+```text
+assets/projects/ai-sales-assistant/workflow.png
+assets/projects/ai-personal-assistant/workflow.png
+assets/projects/automatic-email/workflow.png
+assets/projects/email-reply/workflow.png
+assets/projects/email-summary/workflow.png
+assets/projects/instagram-support/workflow.png
+assets/projects/sentiment-analysis/workflow.png
+```
 
 ## Files
-- `index.html` — page content, structure and social metadata
-- `styles.css` — responsive visual design, motion and reduced-motion support
-- `script.js` — accessible mobile navigation, scroll reveals and hero pointer lighting
-- `favicon.svg` — lightweight site icon
 
-## Preview locally
-Open `index.html` in a browser. An internet connection is used for Google Fonts; the rest of the site is static.
+- `index.html` — page structure and project content
+- `styles.css` — visual design, responsive layouts and motion styles
+- `script.js` — mobile navigation, scroll reveals and screenshot loading state
+- `favicon.svg` — site icon
+- `assets/projects/` — workflow screenshots
 
-## Free deployment
-Publish the repository root using GitHub Pages. No build command is required. Keep the repository name unchanged to preserve the existing GitHub Pages URL.
+## Publishing
 
-## Before publishing
-1. Confirm the LinkedIn and GitHub profile links.
-2. Add approved project demo video and screenshot links when ready.
-3. Review each project description against its final workflow and README.
-4. Add individual project detail pages when the case studies are ready.
+The site is designed for GitHub Pages from the repository root on the `main` branch. Upload updated files to the root while preserving the `assets/` directory.
 
-All project cards describe independently built demonstrations, not paid client deployments. The project visuals are CSS illustrations, not screenshots of live software.
+## Accuracy note
 
-
-## Project screenshots
-
-The three featured project cards load screenshots from these repository paths:
-
-- `assets/projects/executive-assistant/workflow.png`
-- `assets/projects/lead-qualification/workflow.png`
-- `assets/projects/marketing-automation/workflow.png`
-
-Keep these paths and filenames unchanged unless you also update the image references in `index.html`.
+Projects are independent builds and demonstrations, not paid client deployments. Additional case-study descriptions and technical details should be added only after reviewing the relevant project documentation and current workflow.

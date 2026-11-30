@@ -23,7 +23,7 @@
 
   // Reveal content as it enters the viewport; keep it visible when motion is reduced.
   const revealTargets = document.querySelectorAll(
-    '.hero-copy, .hero-visual, .strip-inner, .section-heading, .project-card, .more-work, .about-grid > div, .stack-item, .contact-inner'
+    '.hero-copy, .hero-visual, .strip-inner, .section-heading, .project-card, .more-automations, .automation-shot, .about-grid > div, .stack-item, .contact-inner'
   );
   revealTargets.forEach((element, index) => {
     element.classList.add('reveal');
@@ -45,6 +45,15 @@
   } else {
     revealTargets.forEach(element => element.classList.add('is-visible'));
   }
+
+
+  // Additional screenshot slots become real image tiles as soon as their files are uploaded to GitHub.
+  document.querySelectorAll('.automation-shot-frame img').forEach(image => {
+    const frame = image.closest('.automation-shot-frame');
+    const markLoaded = () => frame?.classList.add('has-image');
+    if (image.complete && image.naturalWidth > 0) markLoaded();
+    image.addEventListener('load', markLoaded, { once: true });
+  });
 
   // A small pointer-following glow adds depth on desktop without blocking interaction.
   const hero = document.querySelector('.hero');
