@@ -1,0 +1,17 @@
+FAYEMI.DEV — NIFEXO AI MARKETING AUTOMATION UPDATE
+
+The updated workflow screenshot is already included at:
+assets/projects/marketing-automation/workflow.png
+You do not need to add the image manually. The updated case-study HTML already points to this exact path.
+
+In the GitHub repository root:
+1. Replace index.html with the included index.html.
+2. Replace ai-marketing-automation.html with the included ai-marketing-automation.html.
+3. Replace assets/architecture/03-ai-marketing-automation.svg.
+4. Replace assets/projects/marketing-automation/workflow.png with the included screenshot.
+5. Add/update the project README.md in the appropriate project documentation location. If your root README documents the entire portfolio, merge this project README into it rather than replacing the whole portfolio README.
+6. Keep your existing styles.css, script.js, other project assets, and the other two architecture diagrams.
+
+The case-study page uses the existing root-level shared styles.css and other site files. Do not delete them.
+
+The workflow/NIFEXO-AI-Marketing-Automation.json file is a NIFEXO-branded copy of the supplied export. It preserves the node IDs, workflow logic, and credential references. Import it only if you intend to update the workflow in n8n; it does not publish or activate the workflow automatically.
