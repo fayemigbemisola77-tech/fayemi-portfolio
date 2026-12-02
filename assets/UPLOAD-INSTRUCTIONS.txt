@@ -1,0 +1,9 @@
+FAYEMI.DEV — CORRECTED MULTI-PAGE PORTFOLIO UPDATE
+
+IMPORTANT: This package is based on the saved multi-page FAYEMI.DEV portfolio, not the older single-page homepage. It preserves Home, Projects, About, Build Journal, Contact, all ten project case-study routes, the shared stylesheet, and the site script.
+
+Upload/merge the contents into the ROOT of the existing fayemi-portfolio repository. Do not create a nested folder. Keep existing repository assets for the other projects. The included marketing workflow screenshot is already placed at assets/projects/marketing-automation/workflow.png.
+
+Updated files include index.html, projects.html, projects/ai-marketing-automation.html, README.md, projects/README-ai-marketing-automation.md, projects/VIDEO-03-SCRIPT.md, and assets/architecture/03-ai-marketing-automation.svg. The full multi-page site files are included as a recovery baseline.
+
+Do not upload an n8n JSON export to GitHub. The package intentionally excludes it. Do not delete other assets already in your repository.
