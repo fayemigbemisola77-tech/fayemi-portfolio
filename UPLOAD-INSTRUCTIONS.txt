@@ -1,17 +1,9 @@
-FAYEMI.DEV — NIFEXO AI MARKETING AUTOMATION UPDATE
+FAYEMI.DEV — CORRECTED MULTI-PAGE PORTFOLIO UPDATE
 
-The updated workflow screenshot is already included at:
-assets/projects/marketing-automation/workflow.png
-You do not need to add the image manually. The updated case-study HTML already points to this exact path.
+IMPORTANT: This package is based on the saved multi-page FAYEMI.DEV portfolio, not the older single-page homepage. It preserves Home, Projects, About, Build Journal, Contact, all ten project case-study routes, the shared stylesheet, and the site script.
 
-In the GitHub repository root:
-1. Replace index.html with the included index.html.
-2. Replace ai-marketing-automation.html with the included ai-marketing-automation.html.
-3. Replace assets/architecture/03-ai-marketing-automation.svg.
-4. Replace assets/projects/marketing-automation/workflow.png with the included screenshot.
-5. Add/update the project README.md in the appropriate project documentation location. If your root README documents the entire portfolio, merge this project README into it rather than replacing the whole portfolio README.
-6. Keep your existing styles.css, script.js, other project assets, and the other two architecture diagrams.
+Upload/merge the contents into the ROOT of the existing fayemi-portfolio repository. Do not create a nested folder. Keep existing repository assets for the other projects. The included marketing workflow screenshot is already placed at assets/projects/marketing-automation/workflow.png.
 
-The case-study page uses the existing root-level shared styles.css and other site files. Do not delete them.
+Updated files include index.html, projects.html, projects/ai-marketing-automation.html, README.md, projects/README-ai-marketing-automation.md, projects/VIDEO-03-SCRIPT.md, and assets/architecture/03-ai-marketing-automation.svg. The full multi-page site files are included as a recovery baseline.
 
-The workflow/NIFEXO-AI-Marketing-Automation.json file is a NIFEXO-branded copy of the supplied export. It preserves the node IDs, workflow logic, and credential references. Import it only if you intend to update the workflow in n8n; it does not publish or activate the workflow automatically.
+Do not upload an n8n JSON export to GitHub. The package intentionally excludes it. Do not delete other assets already in your repository.
