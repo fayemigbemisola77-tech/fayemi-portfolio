@@ -1,25 +1,80 @@
-# FAYEMI.DEV — Multi-page AI Automation Portfolio
+# FAYEMI.DEV — AI Automation Portfolio
 
-## Deployment
-Upload the contents of this folder to the root of the existing `fayemi-portfolio` GitHub repository (the `main` branch). Keep the existing `assets/` folder and its project screenshots. Do not create a nested folder around these files.
+Personal portfolio of AI automation and workflow engineering projects by Fayemi Oluwanifemi David.
 
-## Pages
-- `index.html` — Home
-- `about.html` — About, toolkit, education and CV
-- `projects.html` — All project case studies
-- `projects/*.html` — Individual project detail pages
-- `journal.html` — Build Journal landing page (planned articles are clearly labelled)
-- `contact.html` — Contact details
+## Recruiter access
 
-## Assets to preserve
-The pages reference existing screenshots under `assets/projects/`. Keep the repository's existing `assets/` directory intact, including `assets/projects/ai-career-discovery/workflow.png`.
+- `Fayemi-Oluwanifemi-David-AI-Automation-CV.pdf` — downloadable PDF CV linked from the homepage and About page.
 
-## Technical notes
-Static HTML/CSS/JS; suitable for GitHub Pages. No build step or framework required. The existing `styles.css`, `script.js` and `favicon.svg` are retained.
+## Website pages
 
+- `index.html` — Home and featured projects
+- `projects.html` — Project catalogue
+- `projects/` — Individual project case studies
+- `about.html` — Background, education and toolkit
+- `journal.html` — Build Journal
+- `contact.html` — Contact information
 
-## Updated flagship project: NIFEXO AI Marketing Automation
+## Featured projects
 
-The AI Marketing Automation case study now documents the tested workflow that creates three campaign variations, generates a separate image for each, embeds each image in its own PDF report, uploads the reports to Google Drive, and delivers them through Gmail. The workflow prepares content for review; it does not publish directly to social platforms.
+1. **AI Executive Business Assistant** — conversational AI connected to email, calendar and document knowledge tools.
+2. **AI Lead Qualification & CRM** — webhook intake, structured AI lead assessment, Google Sheets recording and team notification/follow-up routing.
+3. **AI Marketing Automation (NIFEXO)** — one brief generates three campaign variations, platform-specific copy, hashtags, an individual AI-generated image for each campaign, and a branded PDF report for Google Drive/Gmail delivery.
 
-Detailed project documentation: [`projects/README-ai-marketing-automation.md`](projects/README-ai-marketing-automation.md).
+The portfolio contains ten project demonstrations in total. Individual case-study pages describe each project's scope and implementation.
+
+## Marketing automation workflow
+
+The NIFEXO marketing workflow uses an n8n form trigger to collect business name, industry, topic, target audience, tone, call to action, image style and delivery email. OpenAI generates three campaign variations, each with Instagram, Facebook, LinkedIn and X copy, 15 hashtags and an image prompt. The workflow splits the campaigns, generates an image for each one, converts the image response to a file, embeds it into an HTML report, converts the report to PDF, uploads the output to Google Drive and uses Gmail for delivery.
+
+The workflow prepares content and reports; it does not publish posts to social platforms.
+
+## Repository structure
+
+```text
+.
+├── index.html
+├── projects.html
+├── about.html
+├── journal.html
+├── contact.html
+├── styles.css
+├── script.js
+├── favicon.svg
+├── projects/
+│   ├── ai-executive-business-assistant.html
+│   ├── ai-lead-qualification-crm.html
+│   ├── ai-marketing-automation.html
+│   └── ...other project pages
+└── assets/
+    ├── architecture/
+    │   ├── 01-ai-executive-business-assistant.svg
+    │   ├── 02-ai-lead-qualification-crm.svg
+    │   └── 03-ai-marketing-automation.svg
+    └── projects/
+        └── ...existing project screenshots
+```
+
+## Deployment to GitHub Pages
+
+1. Keep the repository's existing `assets/projects/` screenshots and all current project files.
+2. Upload the updated files from this package into the matching locations in the repository root. Do not create an extra enclosing folder.
+3. Allow the new `assets/architecture/` files and `assets/projects/marketing-automation/workflow.webp` to be added at their exact paths.
+4. Commit to the `main` branch and wait for the GitHub Pages deployment workflow to complete.
+5. Hard-refresh the published website after deployment.
+
+This is a static HTML/CSS/JavaScript site. No build command or framework installation is required.
+
+## Supporting marketing project files
+
+- `projects/README-ai-marketing-automation.md` — project-specific technical documentation.
+
+## Marketing workflow requirements (for the separate n8n workflow)
+
+- n8n with the workflow's supported nodes
+- OpenAI API credential for text and image generation
+- Google Drive credential and destination folder
+- Gmail credential
+- The HTML-to-PDF community node used by the workflow
+
+Configure credentials and destination resources in n8n before importing or running the workflow. Keep API keys and credentials out of this public repository.

@@ -1,94 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
-<defs>
- <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#a78bfa"/></marker>
- <marker id="arrow-muted" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#756b8b"/></marker>
- <filter id="shadow"><feGaussianBlur stdDeviation="5"/></filter>
-</defs>
-<rect width="1600" height="900" fill="#0b0b12"/>
-<text x="70" y="78" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700">AI Marketing Automation</text>
-<text x="70" y="119" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="18">NIFEXO workflow • one brief → three campaign variations → individual image-embedded PDF reports and email delivery</text>
-
-<rect x="70" y="230" width="240" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
-<rect x="70" y="230" width="7" height="110" rx="3" fill="#a78bfa"/>
-<text x="94" y="268" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">On form submission</text>
-<text x="94" y="298" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Business brief +</text>
-<text x="94" y="321" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">audience + tone + CTA +</text>
-<text x="94" y="344" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">email</text>
-<text x="294" y="324" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">TRIGGER</text>
-<rect x="370" y="230" width="250" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
-<rect x="370" y="230" width="7" height="110" rx="3" fill="#a78bfa"/>
-<text x="394" y="268" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Prepare Variables</text>
-<text x="394" y="298" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Prepares form values</text>
-<text x="604" y="324" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">PREP</text>
-<rect x="680" y="230" width="270" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
-<rect x="680" y="230" width="7" height="110" rx="3" fill="#a78bfa"/>
-<text x="704" y="268" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Message a model</text>
-<text x="704" y="298" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">GPT-4o-mini creates 3</text>
-<text x="704" y="321" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">campaign variations</text>
-<text x="934" y="324" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">AI</text>
-<rect x="1010" y="230" width="270" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
-<rect x="1010" y="230" width="7" height="110" rx="3" fill="#a78bfa"/>
-<text x="1034" y="268" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Code in JavaScript1</text>
-<text x="1034" y="298" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Parses JSON into campaigns</text>
-<text x="1034" y="321" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">array</text>
-<text x="1264" y="324" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">PARSE</text>
-<rect x="1330" y="230" width="220" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
-<rect x="1330" y="230" width="7" height="110" rx="3" fill="#a78bfa"/>
-<text x="1354" y="268" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Split Out</text>
-<text x="1354" y="298" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">One item per campaign</text>
-<text x="1534" y="324" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">SPLIT</text>
-<rect x="1330" y="470" width="220" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
-<rect x="1330" y="470" width="7" height="110" rx="3" fill="#a78bfa"/>
-<text x="1354" y="508" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Generate an image</text>
-<text x="1354" y="538" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">GPT Image 1 uses</text>
-<text x="1354" y="561" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">image_prompt</text>
-<text x="1534" y="564" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">IMAGE</text>
-<rect x="1010" y="470" width="270" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
-<rect x="1010" y="470" width="7" height="110" rx="3" fill="#a78bfa"/>
-<text x="1034" y="508" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Build HTML report</text>
-<text x="1034" y="538" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Creates campaign HTML +</text>
-<text x="1034" y="561" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">filename</text>
-<text x="1264" y="564" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">REPORT</text>
-<rect x="680" y="470" width="270" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
-<rect x="680" y="470" width="7" height="110" rx="3" fill="#a78bfa"/>
-<text x="704" y="508" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Convert HTML to PDF</text>
-<text x="704" y="538" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Renders report to PDF file</text>
-<text x="934" y="564" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">PDF</text>
-<rect x="370" y="470" width="250" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
-<rect x="370" y="470" width="7" height="110" rx="3" fill="#a78bfa"/>
-<text x="394" y="508" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Merge</text>
-<text x="394" y="538" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Combine by position</text>
-<text x="604" y="564" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">MERGE</text>
-<rect x="70" y="470" width="240" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
-<rect x="70" y="470" width="7" height="110" rx="3" fill="#a78bfa"/>
-<text x="94" y="508" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Google Drive</text>
-<text x="94" y="538" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Upload PDF to Drive root</text>
-<text x="294" y="564" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">DELIVERY</text>
-<rect x="370" y="690" width="250" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
-<rect x="370" y="690" width="7" height="110" rx="3" fill="#a78bfa"/>
-<text x="394" y="728" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Merge1</text>
-<text x="394" y="758" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Combine by position</text>
-<text x="604" y="784" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">MERGE</text>
-<rect x="70" y="690" width="240" height="110" rx="18" fill="#171522" stroke="#a78bfa" stroke-width="2"/>
-<rect x="70" y="690" width="7" height="110" rx="3" fill="#a78bfa"/>
-<text x="94" y="728" fill="#f5f3ff" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">Gmail</text>
-<text x="94" y="758" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="15">Sends delivery email</text>
-<text x="294" y="784" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">DELIVERY</text>
-<path d="M310,285 L370,285" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
-<path d="M620,285 L680,285" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
-<path d="M950,285 L1010,285" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
-<path d="M1280,285 L1330,285" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
-<path d="M1440,340 L1440,470" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
-<path d="M1330,525 L1280,525" fill="none" stroke="#756b8b" stroke-width="3" marker-end="url(#arrow-muted)"/>
-<path d="M1010,525 L950,525" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
-<path d="M680,525 L620,525" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
-<path d="M370,525 L310,525" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
-<path d="M680,580 L495,690" fill="none" stroke="#756b8b" stroke-width="3" marker-end="url(#arrow-muted)"/>
-<text x="587.5" y="625.0" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="13" text-anchor="middle">PDF → Merge1</text>
-<path d="M190,580 L370,745" fill="none" stroke="#756b8b" stroke-width="3" marker-end="url(#arrow-muted)"/>
-<text x="280.0" y="652.5" fill="#b8b2c9" font-family="Inter,Arial,sans-serif" font-size="13" text-anchor="middle">Drive → Merge1</text>
-<path d="M370,745 L310,745" fill="none" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
-<rect x="70" y="815" width="1460" height="72" rx="12" fill="#211d18" stroke="#fbbf24"/>
-<text x="88" y="844" fill="#fbbf24" font-family="Inter,Arial,sans-serif" font-size="15">Export caveat: the PDF node has two connections into Merge and one into Merge1; Drive also feeds Merge1. The diagram simplifies the duplicate PDF-to-Merge input</text>
-<text x="88" y="866" fill="#fbbf24" font-family="Inter,Arial,sans-serif" font-size="15">for readability. The HTML template does not embed the generated image. Verify merge inputs, PDF binary handling and Gmail attachment/link mapping. No direct</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" role="img" aria-labelledby="title desc">
+<title id="title">NIFEXO AI Marketing Automation Architecture</title><desc id="desc">An n8n workflow that accepts a campaign brief, generates three campaigns with OpenAI, processes each campaign individually to generate an image, embeds the image in an HTML report, converts it to PDF and delivers the reports through Google Drive and Gmail.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11111d"/><stop offset="1" stop-color="#090a12"/></linearGradient><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#c084fc"/></linearGradient><filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity=".28"/></filter><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9b8acb"/></marker></defs>
+<rect width="1600" height="1040" rx="28" fill="url(#bg)"/><text x="72" y="76" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">NIFEXO · AUTOMATION ARCHITECTURE</text><text x="72" y="132" fill="#fff" font-family="Arial,sans-serif" font-size="42" font-weight="700">AI Marketing Automation</text><text x="72" y="170" fill="#a8a5b8" font-family="Arial,sans-serif" font-size="18">One brief → three campaign variations → individual visuals → branded PDF reports → delivery</text>
+<g font-family="Arial,sans-serif" filter="url(#shadow)">
+<!-- helper cards -->
+<rect x="70" y="240" width="250" height="126" rx="18" fill="#1b1b2b" stroke="#6653a8"/><text x="98" y="280" fill="#c4b5fd" font-size="15" font-weight="700">01 · INPUT</text><text x="98" y="318" fill="#fff" font-size="24" font-weight="700">Form submission</text><text x="98" y="345" fill="#aaa7ba" font-size="15">Business + campaign brief</text>
+<rect x="370" y="240" width="220" height="126" rx="18" fill="#1b1b2b" stroke="#514a75"/><text x="396" y="280" fill="#c4b5fd" font-size="15" font-weight="700">02 · PREPARE</text><text x="396" y="318" fill="#fff" font-size="23" font-weight="700">Prepare variables</text><text x="396" y="345" fill="#aaa7ba" font-size="15">Map form fields</text>
+<rect x="640" y="240" width="270" height="126" rx="18" fill="#211a34" stroke="#8b5cf6"/><text x="668" y="280" fill="#c4b5fd" font-size="15" font-weight="700">03 · GENERATE</text><text x="668" y="318" fill="#fff" font-size="24" font-weight="700">OpenAI · GPT-4o mini</text><text x="668" y="345" fill="#c7bddb" font-size="15">Three structured campaigns</text>
+<rect x="960" y="240" width="245" height="126" rx="18" fill="#1b1b2b" stroke="#514a75"/><text x="988" y="280" fill="#c4b5fd" font-size="15" font-weight="700">04 · STRUCTURE</text><text x="988" y="318" fill="#fff" font-size="23" font-weight="700">JavaScript parse</text><text x="988" y="345" fill="#aaa7ba" font-size="15">JSON → campaign items</text>
+<rect x="1250" y="240" width="270" height="126" rx="18" fill="#1b1b2b" stroke="#514a75"/><text x="1278" y="280" fill="#c4b5fd" font-size="15" font-weight="700">05 · ITERATE</text><text x="1278" y="318" fill="#fff" font-size="23" font-weight="700">Split Out</text><text x="1278" y="345" fill="#aaa7ba" font-size="15">One campaign per item</text>
+</g>
+<g stroke="#9b8acb" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M320 303H365"/><path d="M590 303H635"/><path d="M910 303H955"/><path d="M1205 303H1245"/></g>
+<!-- per campaign lane -->
+<rect x="70" y="445" width="1450" height="300" rx="24" fill="#141421" stroke="#6653a8" stroke-width="2" stroke-dasharray="10 8"/><rect x="100" y="425" width="250" height="42" rx="21" fill="#30204d"/><text x="125" y="453" fill="#e9ddff" font-family="Arial,sans-serif" font-size="17" font-weight="700">REPEATS FOR EACH CAMPAIGN</text>
+<g font-family="Arial,sans-serif" filter="url(#shadow)">
+<rect x="105" y="520" width="245" height="150" rx="18" fill="#1d1b2d" stroke="#8b5cf6"/><text x="130" y="560" fill="#c4b5fd" font-size="15" font-weight="700">06 · IMAGE</text><text x="130" y="600" fill="#fff" font-size="22" font-weight="700">HTTP Request</text><text x="130" y="630" fill="#aaa7ba" font-size="15">OpenAI image endpoint</text><text x="130" y="651" fill="#aaa7ba" font-size="15">Uses campaign image prompt</text>
+<rect x="405" y="520" width="230" height="150" rx="18" fill="#1b1b2b" stroke="#514a75"/><text x="430" y="560" fill="#c4b5fd" font-size="15" font-weight="700">07 · FILE</text><text x="430" y="600" fill="#fff" font-size="22" font-weight="700">Convert to File</text><text x="430" y="630" fill="#aaa7ba" font-size="15">Base64 image → binary</text>
+<rect x="690" y="520" width="285" height="150" rx="18" fill="#211a34" stroke="#8b5cf6"/><text x="715" y="560" fill="#c4b5fd" font-size="15" font-weight="700">08 · BUILD REPORT</text><text x="715" y="600" fill="#fff" font-size="22" font-weight="700">Build HTML report</text><text x="715" y="630" fill="#aaa7ba" font-size="15">Embeds matching image + copy</text>
+<rect x="1030" y="520" width="240" height="150" rx="18" fill="#1b1b2b" stroke="#514a75"/><text x="1055" y="560" fill="#c4b5fd" font-size="15" font-weight="700">09 · DOCUMENT</text><text x="1055" y="600" fill="#fff" font-size="22" font-weight="700">HTML to PDF</text><text x="1055" y="630" fill="#aaa7ba" font-size="15">Campaign-specific PDF</text>
+<rect x="1320" y="520" width="165" height="150" rx="18" fill="#201b31" stroke="#8b5cf6"/><text x="1342" y="560" fill="#c4b5fd" font-size="15" font-weight="700">OUTPUT</text><text x="1342" y="600" fill="#fff" font-size="22" font-weight="700">PDF</text><text x="1342" y="630" fill="#aaa7ba" font-size="15">× 3 reports</text>
+</g><g stroke="#9b8acb" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M1385 366V480H225V515"/><path d="M350 595H400"/><path d="M635 595H685"/><path d="M975 595H1025"/><path d="M1270 595H1315"/></g>
+<!-- delivery -->
+<text x="72" y="810" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2">DELIVERY</text>
+<g font-family="Arial,sans-serif" filter="url(#shadow)"><rect x="250" y="840" width="390" height="120" rx="18" fill="#14251f" stroke="#3b9b6c"/><text x="282" y="882" fill="#86efac" font-size="15" font-weight="700">10 · STORAGE</text><text x="282" y="920" fill="#fff" font-size="25" font-weight="700">Google Drive · Upload file</text><rect x="850" y="840" width="420" height="120" rx="18" fill="#201a2d" stroke="#a78bfa"/><text x="882" y="882" fill="#c4b5fd" font-size="15" font-weight="700">11 · DELIVERY</text><text x="882" y="920" fill="#fff" font-size="25" font-weight="700">Gmail · Send a message</text></g>
+<g stroke="#9b8acb" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M1400 670V785H445V835"/><path d="M640 900H845"/></g>
+<text x="72" y="1005" fill="#777488" font-family="Arial,sans-serif" font-size="14">FAYEMI.DEV portfolio case study · NIFEXO-branded workflow demonstration</text>
 </svg>

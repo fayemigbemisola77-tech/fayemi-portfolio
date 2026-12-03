@@ -1,9 +1,23 @@
-FAYEMI.DEV — CORRECTED MULTI-PAGE PORTFOLIO UPDATE
+FAYEMI.DEV — NIFEXO MARKETING AUTOMATION UPDATE
 
-IMPORTANT: This package is based on the saved multi-page FAYEMI.DEV portfolio, not the older single-page homepage. It preserves Home, Projects, About, Build Journal, Contact, all ten project case-study routes, the shared stylesheet, and the site script.
+This package is based on the saved multi-page FAYEMI.DEV portfolio build.
+It preserves the original page structure, styles, scripts, navigation and all ten project pages.
 
-Upload/merge the contents into the ROOT of the existing fayemi-portfolio repository. Do not create a nested folder. Keep existing repository assets for the other projects. The included marketing workflow screenshot is already placed at assets/projects/marketing-automation/workflow.png.
+UPLOAD SAFELY
+1. Extract this ZIP on your computer.
+2. Open the extracted folder. Its contents include index.html, projects.html, styles.css, script.js, pages and assets/.
+3. In your existing GitHub repository (fayemi-portfolio, main branch), upload the extracted contents into the repository root. Do not upload the enclosing folder itself.
+4. When GitHub asks about same-name files, replace only the matching website files in this package.
+5. Do NOT delete the existing assets/projects folder. This package intentionally does not contain the other manually uploaded project screenshots.
+6. Add the new assets/architecture files and assets/projects/marketing-automation/workflow.webp at their exact folder paths.
+7. Commit the changes and wait for the GitHub Pages workflow to finish successfully.
 
-Updated files include index.html, projects.html, projects/ai-marketing-automation.html, README.md, projects/README-ai-marketing-automation.md, projects/VIDEO-03-SCRIPT.md, and assets/architecture/03-ai-marketing-automation.svg. The full multi-page site files are included as a recovery baseline.
+CV DOWNLOAD
+- Keep `Fayemi-Oluwanifemi-David-AI-Automation-CV.pdf` in the repository root. The homepage and About page link directly to this PDF for recruiter download.
 
-Do not upload an n8n JSON export to GitHub. The package intentionally excludes it. Do not delete other assets already in your repository.
+IMPORTANT
+- The marketing case study is located at projects/ai-marketing-automation.html.
+- The marketing workflow image is assets/projects/marketing-automation/workflow.webp.
+- Architecture diagrams are in assets/architecture/.
+- The n8n JSON export is NOT included in this website package. Do not upload workflow credentials or secrets to GitHub.
+- FAYEMI.DEV remains the personal portfolio identity. NIFEXO is the brand shown inside the marketing workflow demonstration.
