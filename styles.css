@@ -71,3 +71,14 @@
 @media(max-width:1000px){.automation-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.automation-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.automation-card-copy{padding:13px}.automation-card-copy h4{font-size:14px}.automation-card-copy p{font-size:10px;min-height:90px}.automation-card .automation-shot-frame{height:135px}.automation-tools{gap:7px}.automation-filter{padding:8px 11px;font-size:9px}}
 @media(max-width:430px){.automation-gallery{grid-template-columns:1fr}.automation-card .automation-shot-frame{height:180px}.automation-card-copy p{min-height:0}.image-zoom{opacity:1;transform:none}}
+
+/* System Architecture sections (flagship case studies) */
+.arch-figure{margin:22px 0 14px}
+.arch-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:16px;border:1px solid rgba(150,140,190,.22);background:#080910}
+.arch-scroll a{display:block;line-height:0}
+.arch-figure .architecture-diagram{display:block;width:100%;height:auto;margin:0;border:0;border-radius:0}
+.arch-figure figcaption{margin-top:10px;font-size:.82rem;color:var(--muted,#8f8aa6)}
+.arch-points{margin:16px 0 0;padding-left:20px}
+.arch-points li{margin:6px 0}
+.arch-points strong{color:inherit;font-weight:700}
+@media(max-width:720px){.arch-figure .architecture-diagram{min-width:980px}}

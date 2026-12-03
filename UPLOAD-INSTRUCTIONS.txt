@@ -1,3 +1,8 @@
+ROUTING FIX (read first)
+- The case-study pages live in the projects/ folder. If projects/ is missing from the GitHub repository, every "Explore case study" link returns a 404.
+- Upload the projects/ folder with all 10 .html files and the assets/architecture/ folder. After committing, confirm that github.com/fayemigbemisola77-tech/fayemi-portfolio/tree/main/projects lists the files.
+- Upload at the repository root, not inside an extra folder.
+
 FAYEMI.DEV — NIFEXO MARKETING AUTOMATION UPDATE
 
 This package is based on the saved multi-page FAYEMI.DEV portfolio build.
